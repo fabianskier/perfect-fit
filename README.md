@@ -1,0 +1,18 @@
+# perfect-fit
+
+**English** · [Español](README.es.md)
+
+A step-by-step tutorial, in simple words, to understand and build a RAG. The example is a
+customer service assistant for Perfect Fit, a clothing and shoe store.
+
+> The store and its manuals are fictional. They were written for this tutorial, so that no AI model could already know them.
+
+## Chapters
+
+1. [What is a RAG?](docs/en/01-what-is-a-rag.md)
+
+The other chapters are on their way.
+
+## License
+
+The code is under the [MIT license](LICENSE).
