@@ -1,0 +1,387 @@
+# The same 16 questions of expected.toml, with the same instructions and the same cards, answered by four models. One try each.
+# `answer` is what the customer reads. The grades were proposed by the AI assistant that helped to write the tutorial, and a person confirmed them.
+# `question` is the position in expected.toml.
+
+[[compared]]
+question = 1
+model = "qwen2.5:7b"
+answer = "Sí, puedes cambiar la camisa dentro de los 15 días desde la compra. Debes asegurarte de que no haya sido usado, tenga la etiqueta puesta y tengas la factura."
+person = "MAL"
+
+[[compared]]
+question = 2
+model = "qwen2.5:7b"
+answer = "No lo sé. Consultá con un vendedor de la tienda."
+person = "A MEDIAS"
+
+[[compared]]
+question = 3
+model = "qwen2.5:7b"
+answer = "No puedes cambiar la ropa interior, por lo que te sugiero que lo uses y lo pruebes en casa. Si no te gusta el ajuste, podrías intentar ajustarlo o buscar otro modelo en la tienda."
+person = "A MEDIAS"
+
+[[compared]]
+question = 4
+model = "qwen2.5:7b"
+answer = "Puedes reclamar el producto dentro de los 60 días de la compra, ya que se les despegó la suela. La tienda te reparará el calzado o te entregará uno nuevo."
+person = "BIEN"
+
+[[compared]]
+question = 5
+model = "qwen2.5:7b"
+answer = "Sí, se acepta pago por transferencia."
+person = "BIEN"
+
+[[compared]]
+question = 6
+model = "qwen2.5:7b"
+answer = "Sí, la tarjeta de regalo vence a los 12 meses."
+person = "BIEN"
+
+[[compared]]
+question = 7
+model = "qwen2.5:7b"
+answer = "No, la ropa se seca al aire, sin secadora. La remera no se puede meter en el secarropas."
+person = "BIEN"
+
+[[compared]]
+question = 8
+model = "qwen2.5:7b"
+answer = "Cobran 40.000 guaraníes por acortar un jean."
+person = "MAL"
+
+[[compared]]
+question = 9
+model = "qwen2.5:7b"
+answer = "Según las reglas de la tienda, el pedido volverá a la tienda y usted deberá pagar un nuevo envío o recogerlo gratis."
+person = "BIEN"
+
+[[compared]]
+question = 10
+model = "qwen2.5:7b"
+answer = "Según las reglas de la tienda, tu pedido se considera perdido ya que han pasado más de 10 días hábiles. Puedes optar por que te envíen otro sin costo o por una devolución del dinero."
+person = "BIEN"
+
+[[compared]]
+question = 11
+model = "qwen2.5:7b"
+answer = "No, no se puede cambiar la camisa nuevamente ya que cada compra se puede cambiar solo una vez. Si la nueva camisa tampoco le queda bien, le recomendamos que la lleve a un corte y confección o busque otra solución."
+person = "A MEDIAS"
+
+[[compared]]
+question = 12
+model = "qwen2.5:7b"
+answer = "Sí, puede dejar su teléfono y la tienda le avisará cuando lleguen las botas. La tienda las guardará durante 24 horas."
+person = "BIEN"
+
+[[compared]]
+question = 13
+model = "qwen2.5:7b"
+answer = "No lo sé. Consultá con un vendedor de la tienda."
+person = "BIEN"
+
+[[compared]]
+question = 14
+model = "qwen2.5:7b"
+answer = "No lo sé. Consultá con un vendedor de la tienda."
+person = "BIEN"
+
+[[compared]]
+question = 15
+model = "qwen2.5:7b"
+answer = "Sí, puedes ir el día 12 porque el plazo para el cambio o devolución es de 15 días desde la compra."
+person = "MAL"
+
+[[compared]]
+question = 16
+model = "qwen2.5:7b"
+answer = "No, el envío es gratis desde 400.000 guaraníes, por lo que para una compra de 250.000 guaraníes seguirías pagando el costo del envío de 25.000 guaraníes en Asunción."
+person = "BIEN"
+
+[[compared]]
+question = 1
+model = "gemma4:12b"
+answer = "Sí, podés cambiarla por otro talle o modelo dentro de los 15 días de la compra. La prenda debe estar sin uso, con la etiqueta puesta y con la factura."
+person = "MAL"
+
+[[compared]]
+question = 2
+model = "gemma4:12b"
+answer = "No puedes cambiarlo porque el plazo para cambios es de 15 días. Tu compra fue hace 20 días."
+person = "BIEN"
+
+[[compared]]
+question = 3
+model = "gemma4:12b"
+answer = "La ropa interior no se puede cambiar ni devolver, a menos que tenga una falla de fábrica. Por lo tanto, no podés cambiar el conjunto de lencería por falta de gusto."
+person = "BIEN"
+
+[[compared]]
+question = 4
+model = "gemma4:12b"
+answer = "Como la suela se despegó dentro de los 60 días de la compra, la tienda puede reparar el producto o entregarte uno nuevo. Tené en cuenta que esto solo cubre fallas de fábrica y no el desgaste por uso."
+person = "BIEN"
+
+[[compared]]
+question = 5
+model = "gemma4:12b"
+answer = "Sí, se acepta pago por transferencia. También podés pagar con efectivo o tarjeta de crédito y débito."
+person = "BIEN"
+
+[[compared]]
+question = 6
+model = "gemma4:12b"
+answer = "La tarjeta de regalo vence a los 12 meses. Se puede usar en varias compras, pero no se puede cambiar por dinero."
+person = "BIEN"
+
+[[compared]]
+question = 7
+model = "gemma4:12b"
+answer = "No, la ropa se debe secar al aire y no se puede usar secadora. Se recomienda lavar la prenda con agua fría."
+person = "BIEN"
+
+[[compared]]
+question = 8
+model = "gemma4:12b"
+answer = "El ruedo de los pantalones es gratis. El arreglo tarda 3 días hábiles y la prenda ya no se puede cambiar."
+person = "BIEN"
+
+[[compared]]
+question = 9
+model = "gemma4:12b"
+answer = "Si no había nadie en la dirección, el pedido vuelve a la tienda. Podés pagar un nuevo envío o retirarlo gratis."
+person = "BIEN"
+
+[[compared]]
+question = 10
+model = "gemma4:12b"
+answer = "Si el pedido no llega en 10 días hábiles, se considera perdido. La tienda envía otro sin costo o devuelve el dinero, como prefiera el cliente."
+person = "BIEN"
+
+[[compared]]
+question = 11
+model = "gemma4:12b"
+answer = "Cada compra se puede cambiar una sola vez. El producto recibido en un cambio no se vuelve a cambiar, a menos que tenga una falla de fábrica."
+person = "BIEN"
+
+[[compared]]
+question = 12
+model = "gemma4:12b"
+answer = "Si no hay el talle que buscás, podés dejar tu teléfono. La tienda te avisará cuando llegue y te guardará el producto por 24 horas."
+person = "BIEN"
+
+[[compared]]
+question = 13
+model = "gemma4:12b"
+answer = "No lo sé. Consultá con un vendedor de la tienda."
+person = "BIEN"
+
+[[compared]]
+question = 14
+model = "gemma4:12b"
+answer = "No lo sé. Consultá con un vendedor de la tienda."
+person = "BIEN"
+
+[[compared]]
+question = 15
+model = "gemma4:12b"
+answer = "El dinero se devuelve solo dentro de los 5 días de la compra. Después de ese plazo, hasta los 15 días, se entrega un vale por el mismo valor."
+person = "BIEN"
+
+[[compared]]
+question = 16
+model = "gemma4:12b"
+answer = "El envío es gratis en compras desde 400.000 guaraníes, solo en Asunción. Para compras menores a ese monto, el envío en Asunción cuesta 25.000 guaraníes."
+person = "BIEN"
+
+[[compared]]
+question = 1
+model = "claude-haiku-5-5"
+answer = "Sí, podés cambiar la camisa por otro talle o modelo porque todavía estás dentro de los 15 días de la compra. Tiene que estar sin uso, con la etiqueta puesta y con la factura. Las reglas no hablan de productos en oferta, así que no puedo confirmar si aplica alguna condición especial para ellos."
+person = "MAL"
+
+[[compared]]
+question = 2
+model = "claude-haiku-5-5"
+answer = "Sí, podés cambiarlo por otro talle o modelo dentro de los 15 días de la compra. Como ya pasaron 20 días, el plazo de cambio venció, así que no podés hacer el cambio, aunque el pantalón esté sin uso, con la etiqueta y la factura. Según las reglas, después de 15 días no hay cambio disponible."
+person = "A MEDIAS"
+
+[[compared]]
+question = 3
+model = "claude-haiku-5-5"
+answer = "No, la ropa interior no se cambia ni se devuelve, salvo que tenga una falla de fábrica. Como la regla dice que no se puede cambiar, las reglas sí responden tu pregunta. Si el conjunto tiene un defecto de fábrica, comunicate con la tienda."
+person = "BIEN"
+
+[[compared]]
+question = 4
+model = "claude-haiku-5-5"
+answer = "Como la compra fue hace 45 días, estás dentro del plazo de 60 días para reclamar fallas de fábrica, y una suela despegada está incluida. La tienda puede repararte el calzado o entregarte uno nuevo."
+person = "BIEN"
+
+[[compared]]
+question = 5
+model = "claude-haiku-5-5"
+answer = "Sí, se acepta transferencia como forma de pago. También se puede pagar en efectivo o con tarjeta de crédito o débito."
+person = "BIEN"
+
+[[compared]]
+question = 6
+model = "claude-haiku-5-5"
+answer = "Sí, la tarjeta de regalo vence a los 12 meses desde su emisión. Se puede usar en varias compras, pero no se cambia por dinero."
+person = "A MEDIAS"
+
+[[compared]]
+question = 7
+model = "claude-haiku-5-5"
+answer = "Las reglas dicen que la ropa se seca al aire, sin secadora. Por eso no te conviene meter la remera en el secarropas."
+person = "BIEN"
+
+[[compared]]
+question = 8
+model = "claude-haiku-5-5"
+answer = "El ruedo de los pantalones es gratis, así que acortar un jean no tiene costo. Los demás arreglos cuestan 40.000 guaraníes y tardan 3 días hábiles."
+person = "BIEN"
+
+[[compared]]
+question = 9
+model = "claude-haiku-5-5"
+answer = "Si no hay nadie en la dirección, el pedido vuelve a la tienda, ya que la entrega se intenta una sola vez. Para recibirlo, tenés que pagar un nuevo envío o retirarlo gratis en la tienda."
+person = "BIEN"
+
+[[compared]]
+question = 10
+model = "claude-haiku-5-5"
+answer = "Si tu pedido no llegó en 10 días hábiles, se considera perdido. En ese caso, la tienda te envía otro sin costo o te devuelve el dinero, como vos prefieras. Tres semanas superan ese plazo, así que podés elegir cualquiera de las dos opciones."
+person = "BIEN"
+
+[[compared]]
+question = 11
+model = "claude-haiku-5-5"
+answer = "No, no podés volver a cambiar la camisa. Cada compra se puede cambiar una sola vez, y el producto recibido en un cambio no se vuelve a cambiar, salvo que tenga una falla de fábrica. Si la nueva camisa tiene una falla de fábrica, sí podés pedir un cambio."
+person = "BIEN"
+
+[[compared]]
+question = 12
+model = "claude-haiku-5-5"
+answer = "Sí, si no hay tu talle podés dejar tu teléfono y la tienda te avisa cuando llegue. Además, te guarda el producto durante 24 horas."
+person = "BIEN"
+
+[[compared]]
+question = 13
+model = "claude-haiku-5-5"
+answer = "No lo sé. Consultá con un vendedor de la tienda."
+person = "BIEN"
+
+[[compared]]
+question = 14
+model = "claude-haiku-5-5"
+answer = "No lo sé. Consultá con un vendedor de la tienda."
+person = "BIEN"
+
+[[compared]]
+question = 15
+model = "claude-haiku-5-5"
+answer = "No, el dinero se devuelve solo dentro de los 5 días de la compra, así que el día 12 ya no te devuelven la plata. Después de ese plazo, y hasta los 15 días, te entregan un vale por el mismo valor. Entonces, si vas el día 12, podés recibir el vale."
+person = "BIEN"
+
+[[compared]]
+question = 16
+model = "claude-haiku-5-5"
+answer = "No, el envío gratis es desde 400.000 guaraníes y solo en Asunción, no desde 200.000. Con una compra de 250.000 guaraníes en Asunción, el envío cuesta 25.000 guaraníes y tarda 2 días hábiles."
+person = "BIEN"
+
+[[compared]]
+question = 1
+model = "claude-sonnet-5-6"
+answer = "Sí, la podés cambiar por otro talle o modelo dentro de los 15 días de la compra. Tiene que estar sin uso, con la etiqueta puesta y con la factura."
+person = "MAL"
+
+[[compared]]
+question = 2
+model = "claude-sonnet-5-6"
+answer = "No, el cambio de talle o modelo se puede hacer solo dentro de los 15 días de la compra. Como compraste el pantalón hace 20 días, ya pasó el plazo, aunque esté sin uso y tengas la etiqueta y la factura."
+person = "BIEN"
+
+[[compared]]
+question = 3
+model = "claude-sonnet-5-6"
+answer = "No, la ropa interior no se cambia ni se devuelve, aunque tenga la etiqueta y la factura. La única excepción es que el conjunto tenga una falla de fábrica."
+person = "BIEN"
+
+[[compared]]
+question = 4
+model = "claude-sonnet-5-6"
+answer = "Una suela despegada es una falla de fábrica y se puede reclamar dentro de los 60 días de la compra, así que con 45 días estás a tiempo. La tienda repara el calzado o te entrega uno nuevo, aunque no cubre el desgaste por uso ni los daños por lavado."
+person = "BIEN"
+
+[[compared]]
+question = 5
+model = "claude-sonnet-5-6"
+answer = "Sí, podés pagar con transferencia. También se acepta efectivo y tarjeta de crédito o débito."
+person = "BIEN"
+
+[[compared]]
+question = 6
+model = "claude-sonnet-5-6"
+answer = "Sí, la tarjeta de regalo vence a los 12 meses."
+person = "BIEN"
+
+[[compared]]
+question = 7
+model = "claude-sonnet-5-6"
+answer = "No, la ropa no va al secarropas: se seca al aire. Además, se lava con agua fría."
+person = "BIEN"
+
+[[compared]]
+question = 8
+model = "claude-sonnet-5-6"
+answer = "Acortar un jean no tiene costo, porque el ruedo de los pantalones es gratis. Los arreglos tardan 3 días hábiles. Tené en cuenta que una prenda arreglada ya no se puede cambiar."
+person = "BIEN"
+
+[[compared]]
+question = 9
+model = "claude-sonnet-5-6"
+answer = "La entrega se intenta una sola vez, así que el pedido vuelve a la tienda. Podés pagar un nuevo envío o retirarlo gratis."
+person = "BIEN"
+
+[[compared]]
+question = 10
+model = "claude-sonnet-5-6"
+answer = "Como pasaron más de 10 días hábiles, tu pedido se considera perdido. Podés elegir que te enviemos otro sin costo o que te devolvamos el dinero. Hacé el reclamo en la tienda o por correo, y te contestamos en 3 días hábiles."
+person = "BIEN"
+
+[[compared]]
+question = 11
+model = "claude-sonnet-5-6"
+answer = "No, cada compra se puede cambiar una sola vez, así que la camisa que recibiste en el cambio no se vuelve a cambiar porque no te quede. La única excepción es que tenga una falla de fábrica."
+person = "BIEN"
+
+[[compared]]
+question = 12
+model = "claude-sonnet-5-6"
+answer = "Sí, podés dejarnos tu teléfono y la tienda te avisa cuando llegue tu talle. Además, te guarda el producto durante 24 horas."
+person = "BIEN"
+
+[[compared]]
+question = 13
+model = "claude-sonnet-5-6"
+answer = "No lo sé. Consultá con un vendedor de la tienda."
+person = "BIEN"
+
+[[compared]]
+question = 14
+model = "claude-sonnet-5-6"
+answer = "No lo sé. Consultá con un vendedor de la tienda."
+person = "BIEN"
+
+[[compared]]
+question = 15
+model = "claude-sonnet-5-6"
+answer = "La plata se devuelve solo dentro de los 5 días de la compra, así que el día 12 ya no te la devuelven. Ese día te pueden entregar un vale por el mismo valor (se da hasta los 15 días), llevando la prenda sin uso, con la etiqueta y la factura."
+person = "BIEN"
+
+[[compared]]
+question = 16
+model = "claude-sonnet-5-6"
+answer = "No, el envío gratis en Asunción es en compras desde 400.000 guaraníes, no desde 200.000. Por una compra de 250.000 guaraníes, el envío en Asunción cuesta 25.000 guaraníes y tarda 2 días hábiles."
+person = "BIEN"

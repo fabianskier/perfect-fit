@@ -20,6 +20,7 @@ customer service assistant for Perfect Fit, a clothing and shoe store.
 9. [A model as the judge](docs/en/09-a-model-as-the-judge.md)
 10. [Structured output](docs/en/10-structured-output.md)
 11. [Traces](docs/en/11-traces.md)
+12. [Comparing models](docs/en/12-comparing-models.md)
 
 The other chapters are on their way.
 
