@@ -80,6 +80,8 @@ uv run python -m perfect_fit.cards
 ```
 
 You will see `38 cards: 30 in force and 8 old`, and then the list. "In force" means valid today. The titles are in Spanish, like the manuals.
+To follow along, there is a translation of [the 2025 manual](../../data/manual-2025.en.md) and of [the 2023 one](../../data/manual-2023.en.md).
+It is only for reading: the program uses the ones in Spanish.
 
 Everything is in [`cards.py`](../../src/perfect_fit/cards.py). It has three parts.
 

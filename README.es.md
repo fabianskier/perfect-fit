@@ -6,6 +6,7 @@ Un tutorial paso a paso, en palabras simples, para entender y construir un RAG. 
 asistente de atención al cliente para Perfect Fit, una tienda de ropa y calzado.
 
 > La tienda y sus manuales son ficticios. Los escribimos para este tutorial, para que ningún modelo de IA los conociera de antes.
+> Podés leerlos acá: [2025, el vigente](data/manual-2025.md), y [2023, el viejo](data/manual-2023.md).
 
 ## Capítulos
 

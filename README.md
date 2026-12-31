@@ -6,6 +6,8 @@ A step-by-step tutorial, in simple words, to understand and build a RAG. The exa
 customer service assistant for Perfect Fit, a clothing and shoe store.
 
 > The store and its manuals are fictional. They were written for this tutorial, so that no AI model could already know them.
+> The programs read them in Spanish. You can read them in English too: [2025, in force](data/manual-2025.en.md), and
+> [2023, the old one](data/manual-2023.en.md).
 
 ## Chapters
 

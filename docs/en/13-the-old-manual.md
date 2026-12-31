@@ -118,8 +118,8 @@ If your computer has little memory, change `MODEL` to `qwen2.5:7b`. The answers 
 
 > **Customer:** I bought a jacket 10 days ago, it's unused, with the tag and the receipt. Do I get my money back?
 
-Look for the rule "Devolución del dinero" (refunds) in both manuals, [the one from 2023](../../data/manual-2023.md) and
-[the one from 2025](../../data/manual-2025.md). What will the model answer with both? And only with the one in force? Then try it:
+Look for the rule "Refunds" in the translation of both manuals, [the one from 2023](../../data/manual-2023.en.md) and
+[the one from 2025](../../data/manual-2025.en.md). What will the model answer with both? And only with the one in force? Then try it:
 
 ```bash
 uv run python -m perfect_fit.old_manual "Compré una campera hace 10 días, está sin uso, con la etiqueta y la factura. ¿Me devuelven el dinero?"
