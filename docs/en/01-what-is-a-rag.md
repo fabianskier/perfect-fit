@@ -89,6 +89,23 @@ A RAG helps, but it isn't magic. In the next chapters we will see why it fails a
 *The answers are real. They were written in Spanish by qwen2.5:7b, a small and free model, once each, and translated here. A **model** is the
 program that writes the answers. They are an example, not a measurement: another model may answer differently.*
 
+## What about a better model?
+
+We ran the same tests with Claude Haiku 5.5, a paid model. The twelve answers cost less than one US cent.
+
+| Across the four customers | qwen2.5:7b, free | Claude Haiku 5.5, paid |
+|---|---|---|
+| Without the manual, says that it doesn't know the rule | 0 of 4 | 2 of 4 |
+| With today's rule, the answer is completely right | 1 of 4 | 3 of 4 |
+| With the old rule, the answer is wrong | **4 of 4** | **4 of 4** |
+
+The paid model makes up less and reads better. Without the manual, it said about the trousers: *"I don't have the exact exchange period of
+Perfect Fit at hand"*. But about the lingerie it said yes, and quoted a law that nobody had given it.
+
+Look at the last row: with the old rule, both of them always failed. **A better model doesn't fix old information.**
+
+*One try per answer, read by the AI assistant that helped to write this tutorial. It is an example, not a measurement.*
+
 ## Your turn
 
 You don't need to install anything. Open the AI assistant you use and try two things, each in a new conversation.
