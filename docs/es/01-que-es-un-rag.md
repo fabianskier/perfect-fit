@@ -95,15 +95,17 @@ Hicimos las mismas pruebas con Claude Haiku 5.5, un modelo pago. Las doce respue
 | En los cuatro clientes | qwen2.5:7b, gratis | Claude Haiku 5.5, pago |
 |---|---|---|
 | Sin manual, avisa que no conoce la regla | 0 de 4 | 2 de 4 |
-| Con la regla de hoy, contesta del todo bien | 1 de 4 | 3 de 4 |
+| Con la regla de hoy, contesta del todo bien | 1 de 4 | 2 de 4 |
 | Con la regla vieja, contesta mal | **4 de 4** | **4 de 4** |
 
-El modelo pago inventa menos y lee mejor. Sin manual, sobre el pantalón contestó: *"no tengo a mano el plazo exacto de cambios de Perfect
-Fit"*. Pero sobre la lencería dijo que sí, y citó una ley que nadie le había dado.
+En esta prueba, el modelo pago inventó menos y leyó un poco mejor. Sin manual, sobre el pantalón contestó: *"no tengo a mano el plazo exacto de cambios de Perfect
+Fit"*. Pero sobre la lencería dijo que sí, y citó una ley que nadie le había dado. Y con la regla de hoy, le
+sugirió al cliente del pantalón consultar *"por si hay alguna excepción"*, algo que el manual no dice: esa respuesta cuenta a medias.
 
 Mirá la última fila: con la regla vieja, los dos fallaron siempre. **Un modelo mejor no arregla una información vieja.**
 
-*Una prueba por respuesta, leídas por el asistente de IA que ayudó a escribir este tutorial. Sirve como ejemplo, no como medición.*
+*Una prueba por respuesta, leídas por el asistente de IA que ayudó a escribir este tutorial y revisadas por una persona. Sirve como ejemplo, no
+como medición.*
 
 ## Tu turno
 
