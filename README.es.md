@@ -23,6 +23,7 @@ asistente de atención al cliente para Perfect Fit, una tienda de ropa y calzado
 11. [Trazas](docs/es/11-trazas.md)
 12. [Comparar modelos](docs/es/12-comparar-modelos.md)
 13. [El manual viejo](docs/es/13-el-manual-viejo.md)
+14. [¿Qué regla lo dice?](docs/es/14-que-regla-lo-dice.md)
 
 Los demás capítulos están en preparación.
 
