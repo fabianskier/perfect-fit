@@ -5,7 +5,9 @@ description = "A step-by-step tutorial to understand and build a RAG, with a fic
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "snowballstemmer>=3.2.1",
+]
 
 [build-system]
 requires = ["uv_build>=0.13.10,<0.14"]
@@ -29,6 +31,11 @@ strict = true
 files = ["src", "tests"]
 mypy_path = ["src"]
 explicit_package_bases = true
+
+# It has no type information.
+[[tool.mypy.overrides]]
+module = "snowballstemmer"
+ignore_missing_imports = true
 
 [dependency-groups]
 dev = [

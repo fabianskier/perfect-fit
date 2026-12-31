@@ -13,6 +13,7 @@ customer service assistant for Perfect Fit, a clothing and shoe store.
 2. [Preparing the information](docs/en/02-preparing-the-information.md)
 3. [Test questions](docs/en/03-test-questions.md)
 4. [Search by words](docs/en/04-search-by-words.md)
+5. [Word stems](docs/en/05-word-stems.md)
 
 The other chapters are on their way.
 

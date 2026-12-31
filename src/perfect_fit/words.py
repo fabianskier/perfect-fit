@@ -1,6 +1,7 @@
 """Chapter 4: finds the cards that share words with the question. Run it with: uv run python -m perfect_fit.words"""
 
 import re
+from collections.abc import Callable
 from pathlib import Path
 
 from perfect_fit.cards import Card, load_cards
@@ -11,8 +12,8 @@ def split_words(text: str) -> set[str]:
     return set(re.findall(r"\w+", text.lower()))
 
 
-def card_words(card: Card) -> set[str]:
-    return split_words(f"{card.title} {card.text}")
+def card_words(card: Card, split: Callable[[str], set[str]] = split_words) -> set[str]:
+    return split(f"{card.title} {card.text}")
 
 
 def best_three(points: list[float], cards: list[Card]) -> list[Card]:
@@ -27,10 +28,10 @@ def count_words(question: str, cards: list[Card]) -> list[Card]:
     return best_three([len(asked & card_words(card)) for card in cards], cards)
 
 
-def rare_words(question: str, cards: list[Card]) -> list[Card]:
+def rare_words(question: str, cards: list[Card], split: Callable[[str], set[str]] = split_words) -> list[Card]:
     """A shared word is worth 1 point divided by the number of cards that have it."""
-    asked = split_words(question)
-    words = [card_words(card) for card in cards]
+    asked = split(question)
+    words = [card_words(card, split) for card in cards]
     value = {word: 1 / max(1, sum(word in card for card in words)) for word in asked}
     return best_three([sum(value[word] for word in sorted(asked & card)) for card in words], cards)
 
