@@ -8,6 +8,10 @@ asistente de atención al cliente para Perfect Fit, una tienda de ropa y calzado
 > La tienda y sus manuales son ficticios. Los escribimos para este tutorial, para que ningún modelo de IA los conociera de antes.
 > Podés leerlos acá: [2025, el vigente](data/manual-2025.md), y [2023, el viejo](data/manual-2023.md).
 
+[![Mirá el video de un minuto: un chat donde la IA inventa una respuesta, y los pasos que no hizo](docs/images/video-es.jpg)](docs/videos/perfect-fit-es.mp4)
+
+**[Mirá el video](docs/videos/perfect-fit-es.mp4)**: dura un minuto, con voz y subtítulos. La pantalla es una recreación. Las respuestas son reales.
+
 ## Capítulos
 
 ### Parte 1: un RAG que funciona

@@ -9,6 +9,11 @@ customer service assistant for Perfect Fit, a clothing and shoe store.
 > The programs read them in Spanish. You can read them in English too: [2025, in force](data/manual-2025.en.md), and
 > [2023, the old one](data/manual-2023.en.md).
 
+[![Watch the one-minute video: a chat where the AI makes up an answer, and the steps it skipped](docs/images/video-en.jpg)](docs/videos/perfect-fit-en.mp4)
+
+**[Watch the video](docs/videos/perfect-fit-en.mp4)**: one minute, with voice and captions. The screen is a recreation. The answers are real,
+translated from Spanish.
+
 ## Chapters
 
 ### Part 1: a RAG that works
