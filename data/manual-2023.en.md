@@ -9,7 +9,7 @@
 ## 1. Opening hours
 The store opens from Monday to Saturday, from 09:00 to 20:00. It is closed on Sundays and public holidays.
 
-## 2. Exchanging the size or the model
+## 2. Exchanging a size or model
 Clothes and shoes can be exchanged for another size or model within 30 days of the purchase. They have to be unused, with the tag on and with the
 receipt.
 
@@ -28,5 +28,5 @@ All alterations, hemming trousers included, cost 20,000 guaraníes. They take 5 
 ## 7. Free shipping
 Shipping is free for purchases from 200,000 guaraníes, to the whole country.
 
-## 8. Ways to pay
+## 8. Payment methods
 The store accepts cash, and credit or debit card. With a credit card, customers can pay in up to 3 instalments without interest.

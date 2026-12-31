@@ -9,7 +9,7 @@
 ## 1. Opening hours
 The store opens from Monday to Friday, from 08:00 to 19:00, and on Saturdays, from 08:00 to 13:00. It is closed on Sundays and public holidays.
 
-## 2. Exchanging the size or the model
+## 2. Exchanging a size or model
 Clothes and shoes can be exchanged for another size or model within 15 days of the purchase. They have to be unused, with the tag on and with the
 receipt.
 
@@ -45,7 +45,7 @@ Shipping is free for purchases from 400,000 guaraníes, only in Asunción.
 Anything bought online can be exchanged in the store or by shipping. The customer pays the shipping of the exchange, unless the store sent the
 wrong product.
 
-## 12. Ways to pay
+## 12. Payment methods
 The store accepts cash, bank transfer, and credit or debit card. With a credit card, customers can pay in up to 6 instalments without interest.
 
 ## 13. Holding an item
@@ -66,8 +66,8 @@ Each purchase can be exchanged only once. The product received in an exchange ca
 ## 18. Shoes worn in the street
 Shoes should be tried on inside the house. If the sole has marks from the street, they count as used and can't be exchanged.
 
-## 19. Personalised items
-Items with a name, a number or embroidery made to order can't be exchanged or returned, unless the store made a mistake.
+## 19. Personalized clothes
+Clothes with a name, a number or embroidery made to order can't be exchanged or returned, unless the store made a mistake.
 
 ## 20. Cancelling an order
 An online order can be cancelled at no cost before it leaves the store. The money is returned within 5 working days. If it has already left, the

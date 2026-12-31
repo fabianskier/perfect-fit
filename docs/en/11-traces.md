@@ -79,7 +79,7 @@ You need Ollama open and the two models of chapter 7. In the project's folder, t
 uv run python -m perfect_fit.traces
 ```
 
-It answers the four customers, and shows every step. This is how the shirt starts. The three rules are "changing the size or model", "online
+It answers the four customers, and shows every step. This is how the shirt starts. The three rules are "exchanging a size or model", "online
 purchases" and "second exchange":
 
 ```text

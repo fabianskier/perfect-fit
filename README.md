@@ -11,6 +11,8 @@ customer service assistant for Perfect Fit, a clothing and shoe store.
 
 ## Chapters
 
+### Part 1: a RAG that works
+
 1. [What is a RAG?](docs/en/01-what-is-a-rag.md)
 2. [Preparing the information](docs/en/02-preparing-the-information.md)
 3. [Test questions](docs/en/03-test-questions.md)
@@ -18,15 +20,44 @@ customer service assistant for Perfect Fit, a clothing and shoe store.
 5. [Word stems](docs/en/05-word-stems.md)
 6. [Embeddings](docs/en/06-embeddings.md)
 7. [Answering](docs/en/07-answering.md)
+
+### Part 2: measuring
+
 8. [What is a good answer?](docs/en/08-what-is-a-good-answer.md)
 9. [A model as the judge](docs/en/09-a-model-as-the-judge.md)
 10. [Structured output](docs/en/10-structured-output.md)
 11. [Traces](docs/en/11-traces.md)
 12. [Comparing models](docs/en/12-comparing-models.md)
+
+### Part 3: old rules and invented advice
+
 13. [The old manual](docs/en/13-the-old-manual.md)
 14. [Which rule says it?](docs/en/14-which-rule-says-it.md)
 
-The other chapters are on their way.
+### Part 4: improvements, not written yet
+
+- A bigger store, with a vector database
+- Searching by words and by meaning at the same time
+- Manuals that are photos of pages
+- Questions that we never looked at while improving
+- A simple web page
+
+One of our four customers, the one with the shirt on sale, still gets a wrong answer. The chapters explain why, and part 4 will try to fix it.
+
+## What you need
+
+- **To read:** nothing. The first half of every chapter can be read without knowing how to program.
+- **To run the code:** [uv](https://docs.astral.sh/uv/getting-started/installation/), and from chapter 6 on,
+  [Ollama](https://ollama.com/download). Both are free, and every chapter says what to install.
+- **For chapters 13 and 14:** the model `gemma4:12b` takes 7.7 GB, and it's better to have more than 16 GB of memory. With less, you can still
+  read them.
+
+Some chapters show results of Claude models, which are paid. You don't need them.
+
+## How it was made
+
+An AI assistant, Claude, helped to write the texts and the code, and a person reviewed them. The answers of the models are real, translated from
+Spanish. Most come from a single try: they are examples, not measurements.
 
 ## License
 

@@ -28,8 +28,8 @@ El buscador tampoco ayuda. Busca textos que hablen de lo mismo que la pregunta, 
 
 En el mostrador hay un cajón con dos manuales. Podés pegarle al viejo un cartel que diga "no usar". O podés sacarlo del cajón.
 
-Nosotros lo sacamos. En el capítulo 2, cada tarjeta guardó de qué manual viene y si está vigente. Esos datos sobre la tarjeta son los **metadatos**.
-Ahora el programa los usa: antes de buscar, deja solo las tarjetas vigentes.
+Nosotros lo sacamos. En el capítulo 2, cada ficha guardó de qué manual viene y si está vigente. Esos datos sobre la ficha son los **metadatos**.
+Ahora el programa los usa: antes de buscar, deja solo las fichas vigentes.
 
 > **gemma, solo con el manual vigente:** No puedes cambiarlo porque el plazo para cambios es de 15 días. Tu compra fue hace 20 días.
 
@@ -93,7 +93,7 @@ file = "manual-2023.md"
 in_force = false
 ```
 
-**2. El filtro.** Recibe todas las tarjetas y devuelve solo las vigentes:
+**2. El filtro.** Recibe todas las fichas y devuelve solo las vigentes:
 
 ```python
 def only_in_force(cards: list[Card]) -> list[Card]:
