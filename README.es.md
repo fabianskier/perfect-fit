@@ -21,6 +21,7 @@ asistente de atención al cliente para Perfect Fit, una tienda de ropa y calzado
 10. [Salida estructurada](docs/es/10-salida-estructurada.md)
 11. [Trazas](docs/es/11-trazas.md)
 12. [Comparar modelos](docs/es/12-comparar-modelos.md)
+13. [El manual viejo](docs/es/13-el-manual-viejo.md)
 
 Los demás capítulos están en preparación.
 
