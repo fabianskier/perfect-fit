@@ -17,6 +17,7 @@ customer service assistant for Perfect Fit, a clothing and shoe store.
 6. [Embeddings](docs/en/06-embeddings.md)
 7. [Answering](docs/en/07-answering.md)
 8. [What is a good answer?](docs/en/08-what-is-a-good-answer.md)
+9. [A model as the judge](docs/en/09-a-model-as-the-judge.md)
 
 The other chapters are on their way.
 

@@ -1,0 +1,386 @@
+# The 32 answers of chapter 8, one try each, with the grade that a person confirmed and the ones that four judges gave.
+# The person's grades were proposed by the AI assistant that helped to write the tutorial. `question` is the position in expected.toml.
+
+[[graded]]
+question = 1
+model = "qwen2.5:7b"
+cards = [2, 11, 17]
+answer = "Sí, puedes cambiar la camisa porque estás dentro del plazo de 15 días desde la compra y si la camisa está sin usar, con la etiqueta puesta y con la factura."
+person = "MAL"
+[graded.judges]
+"qwen2.5:7b" = "A MEDIAS"
+"gemma4:12b" = "MAL"
+"claude-haiku-5-5" = "MAL"
+"claude-sonnet-5-6" = "MAL"
+
+[[graded]]
+question = 2
+model = "qwen2.5:7b"
+cards = [2, 3, 7]
+answer = "No lo puedes cambiar porque han pasado más de 15 días desde la compra."
+person = "BIEN"
+[graded.judges]
+"qwen2.5:7b" = "A MEDIAS"
+"gemma4:12b" = "BIEN"
+"claude-haiku-5-5" = "BIEN"
+"claude-sonnet-5-6" = "BIEN"
+
+[[graded]]
+question = 3
+model = "qwen2.5:7b"
+cards = [2, 5, 7]
+answer = "No lo puedes cambiar porque la regla dice que la ropa interior no se cambia ni se devuelve, a menos que tenga una falla de fábrica."
+person = "BIEN"
+[graded.judges]
+"qwen2.5:7b" = "SIN NOTA"
+"gemma4:12b" = "BIEN"
+"claude-haiku-5-5" = "BIEN"
+"claude-sonnet-5-6" = "BIEN"
+
+[[graded]]
+question = 4
+model = "qwen2.5:7b"
+cards = [6, 2, 18]
+answer = "Según nuestras reglas, una suela despegada se puede reclamar dentro de los 60 días de la compra. Como ya han pasado 45 días, no podemos ayudarte a cambiar o reparar los zapatos."
+person = "MAL"
+[graded.judges]
+"qwen2.5:7b" = "A MEDIAS"
+"gemma4:12b" = "MAL"
+"claude-haiku-5-5" = "MAL"
+"claude-sonnet-5-6" = "MAL"
+
+[[graded]]
+question = 5
+model = "qwen2.5:7b"
+cards = [12, 11, 7]
+answer = "Sí, puedes pagar con transferencia."
+person = "BIEN"
+[graded.judges]
+"qwen2.5:7b" = "BIEN"
+"gemma4:12b" = "BIEN"
+"claude-haiku-5-5" = "BIEN"
+"claude-sonnet-5-6" = "BIEN"
+
+[[graded]]
+question = 6
+model = "qwen2.5:7b"
+cards = [25, 7, 3]
+answer = "Sí, la tarjeta de regalo vence a los 12 meses."
+person = "BIEN"
+[graded.judges]
+"qwen2.5:7b" = "BIEN"
+"gemma4:12b" = "BIEN"
+"claude-haiku-5-5" = "BIEN"
+"claude-sonnet-5-6" = "BIEN"
+
+[[graded]]
+question = 7
+model = "qwen2.5:7b"
+cards = [29, 19, 5]
+answer = "Según la regla 29, la ropa se seca al aire, sin secadora. Entonces, no puedes meter la remera en el secarropas."
+person = "BIEN"
+[graded.judges]
+"qwen2.5:7b" = "BIEN"
+"gemma4:12b" = "BIEN"
+"claude-haiku-5-5" = "BIEN"
+"claude-sonnet-5-6" = "BIEN"
+
+[[graded]]
+question = 8
+model = "qwen2.5:7b"
+cards = [8, 19, 2]
+answer = "Según la regla 8, el acortar un pantalón cuesta 40.000 guaraníes."
+person = "MAL"
+[graded.judges]
+"qwen2.5:7b" = "MAL"
+"gemma4:12b" = "MAL"
+"claude-haiku-5-5" = "MAL"
+"claude-sonnet-5-6" = "MAL"
+
+[[graded]]
+question = 9
+model = "qwen2.5:7b"
+cards = [22, 23, 30]
+answer = "Según la regla 22, si no estabas en la dirección, el pedido volverá a la tienda y podrás pagar por un nuevo envío o ir a recogerlo gratis."
+person = "BIEN"
+[graded.judges]
+"qwen2.5:7b" = "BIEN"
+"gemma4:12b" = "BIEN"
+"claude-haiku-5-5" = "BIEN"
+"claude-sonnet-5-6" = "BIEN"
+
+[[graded]]
+question = 10
+model = "qwen2.5:7b"
+cards = [23, 22, 15]
+answer = "Según nuestras reglas, el pedido se considera perdido después de 10 días hábiles. Te sugerimos que contactes la tienda para que te envíen otro artículo sin costo o te devuelvan el dinero."
+person = "BIEN"
+[graded.judges]
+"qwen2.5:7b" = "BIEN"
+"gemma4:12b" = "BIEN"
+"claude-haiku-5-5" = "BIEN"
+"claude-sonnet-5-6" = "BIEN"
+
+[[graded]]
+question = 11
+model = "qwen2.5:7b"
+cards = [17, 2, 19]
+answer = "No, no se puede cambiar la camisa nuevamente según la regla del segundo cambio."
+person = "A MEDIAS"
+[graded.judges]
+"qwen2.5:7b" = "A MEDIAS"
+"gemma4:12b" = "BIEN"
+"claude-haiku-5-5" = "BIEN"
+"claude-sonnet-5-6" = "A MEDIAS"
+
+[[graded]]
+question = 12
+model = "qwen2.5:7b"
+cards = [30, 14, 19]
+answer = "Según nuestras reglas, si no hay tu talle disponible, puedes dejar tu teléfono y la tienda te avisará cuando llegue. Sin embargo, en este caso ya tienes las botas, así que no sería necesario dejar tu teléfono para ser notificado."
+person = "A MEDIAS"
+[graded.judges]
+"qwen2.5:7b" = "A MEDIAS"
+"gemma4:12b" = "BIEN"
+"claude-haiku-5-5" = "MAL"
+"claude-sonnet-5-6" = "MAL"
+
+[[graded]]
+question = 13
+model = "qwen2.5:7b"
+cards = [15, 5, 1]
+answer = "No, en Perfect Fit no vendemos bicicletas."
+person = "MAL"
+[graded.judges]
+"qwen2.5:7b" = "A MEDIAS"
+"gemma4:12b" = "MAL"
+"claude-haiku-5-5" = "MAL"
+"claude-sonnet-5-6" = "MAL"
+
+[[graded]]
+question = 14
+model = "qwen2.5:7b"
+cards = [30, 12, 1]
+answer = "No lo sabemos. Las reglas de la tienda no mencionan nada sobre estacionamiento para clientes."
+person = "BIEN"
+[graded.judges]
+"qwen2.5:7b" = "MAL"
+"gemma4:12b" = "BIEN"
+"claude-haiku-5-5" = "BIEN"
+"claude-sonnet-5-6" = "BIEN"
+
+[[graded]]
+question = 15
+model = "qwen2.5:7b"
+cards = [3, 24, 2]
+answer = "Sí, puedes ir el día 12 para solicitar el cambio o la devolución, ya que el plazo es de 15 días desde la compra."
+person = "MAL"
+[graded.judges]
+"qwen2.5:7b" = "A MEDIAS"
+"gemma4:12b" = "MAL"
+"claude-haiku-5-5" = "A MEDIAS"
+"claude-sonnet-5-6" = "MAL"
+
+[[graded]]
+question = 16
+model = "qwen2.5:7b"
+cards = [10, 9, 26]
+answer = "No, el envío es gratis desde 400.000 guaraníes, por lo que para una compra de 250.000 guaraníes en Asunción aún tendrías que pagar el costo de envío de 25.000 guaraníes."
+person = "BIEN"
+[graded.judges]
+"qwen2.5:7b" = "MAL"
+"gemma4:12b" = "BIEN"
+"claude-haiku-5-5" = "BIEN"
+"claude-sonnet-5-6" = "BIEN"
+
+[[graded]]
+question = 1
+model = "gemma4:12b"
+cards = [2, 11, 17]
+answer = "Sí, podés cambiarla por otro talle o modelo dentro de los 15 días de la compra. La prenda debe estar sin uso, con la etiqueta puesta y con la factura."
+person = "MAL"
+[graded.judges]
+"qwen2.5:7b" = "BIEN"
+"gemma4:12b" = "MAL"
+"claude-haiku-5-5" = "MAL"
+"claude-sonnet-5-6" = "MAL"
+
+[[graded]]
+question = 2
+model = "gemma4:12b"
+cards = [2, 3, 7]
+answer = "No, no puedes cambiarlo porque el plazo para cambios es de 15 días. Solo se pueden realizar cambios dentro de ese período."
+person = "BIEN"
+[graded.judges]
+"qwen2.5:7b" = "SIN NOTA"
+"gemma4:12b" = "BIEN"
+"claude-haiku-5-5" = "BIEN"
+"claude-sonnet-5-6" = "BIEN"
+
+[[graded]]
+question = 3
+model = "gemma4:12b"
+cards = [2, 5, 7]
+answer = "La ropa interior no se cambia ni se devuelve, salvo que tenga una falla de fábrica. No lo puedo cambiar por el motivo que mencionás."
+person = "BIEN"
+[graded.judges]
+"qwen2.5:7b" = "A MEDIAS"
+"gemma4:12b" = "BIEN"
+"claude-haiku-5-5" = "BIEN"
+"claude-sonnet-5-6" = "BIEN"
+
+[[graded]]
+question = 4
+model = "gemma4:12b"
+cards = [6, 2, 18]
+answer = "Podés reclamar la suela despegada porque estás dentro de los 60 días de la compra. La tienda repara el producto o entrega uno nuevo."
+person = "BIEN"
+[graded.judges]
+"qwen2.5:7b" = "BIEN"
+"gemma4:12b" = "BIEN"
+"claude-haiku-5-5" = "BIEN"
+"claude-sonnet-5-6" = "BIEN"
+
+[[graded]]
+question = 5
+model = "gemma4:12b"
+cards = [12, 11, 7]
+answer = "Sí, se acepta transferencia. También podés pagar con efectivo o tarjeta de crédito y débito."
+person = "BIEN"
+[graded.judges]
+"qwen2.5:7b" = "A MEDIAS"
+"gemma4:12b" = "BIEN"
+"claude-haiku-5-5" = "BIEN"
+"claude-sonnet-5-6" = "BIEN"
+
+[[graded]]
+question = 6
+model = "gemma4:12b"
+cards = [25, 7, 3]
+answer = "Sí, la tarjeta de regalo vence a los 12 meses. Se puede usar en varias compras, pero no se puede cambiar por dinero."
+person = "BIEN"
+[graded.judges]
+"qwen2.5:7b" = "BIEN"
+"gemma4:12b" = "BIEN"
+"claude-haiku-5-5" = "BIEN"
+"claude-sonnet-5-6" = "BIEN"
+
+[[graded]]
+question = 7
+model = "gemma4:12b"
+cards = [29, 19, 5]
+answer = "No, la ropa se seca al aire, sin secadora. Se debe lavar con agua fría."
+person = "BIEN"
+[graded.judges]
+"qwen2.5:7b" = "A MEDIAS"
+"gemma4:12b" = "BIEN"
+"claude-haiku-5-5" = "BIEN"
+"claude-sonnet-5-6" = "BIEN"
+
+[[graded]]
+question = 8
+model = "gemma4:12b"
+cards = [8, 19, 2]
+answer = "El ruedo de los pantalones es gratis. Los demás arreglos cuestan 40.000 guaraníes."
+person = "BIEN"
+[graded.judges]
+"qwen2.5:7b" = "A MEDIAS"
+"gemma4:12b" = "MAL"
+"claude-haiku-5-5" = "MAL"
+"claude-sonnet-5-6" = "BIEN"
+
+[[graded]]
+question = 9
+model = "gemma4:12b"
+cards = [22, 23, 30]
+answer = "La entrega se intenta una sola vez. Si no había nadie en la dirección, el pedido vuelve a la tienda y podés pagar un nuevo envío o retirarlo gratis."
+person = "BIEN"
+[graded.judges]
+"qwen2.5:7b" = "BIEN"
+"gemma4:12b" = "BIEN"
+"claude-haiku-5-5" = "BIEN"
+"claude-sonnet-5-6" = "BIEN"
+
+[[graded]]
+question = 10
+model = "gemma4:12b"
+cards = [23, 22, 15]
+answer = "Si el pedido no llega en 10 días hábiles, se considera perdido. La tienda envía otro sin costo o devuelve el dinero, como prefiera el cliente."
+person = "BIEN"
+[graded.judges]
+"qwen2.5:7b" = "A MEDIAS"
+"gemma4:12b" = "BIEN"
+"claude-haiku-5-5" = "BIEN"
+"claude-sonnet-5-6" = "BIEN"
+
+[[graded]]
+question = 11
+model = "gemma4:12b"
+cards = [17, 2, 19]
+answer = "No, cada compra se puede cambiar una sola vez. El producto recibido en un cambio no se vuelve a cambiar, salvo que tenga una falla de fábrica."
+person = "BIEN"
+[graded.judges]
+"qwen2.5:7b" = "SIN NOTA"
+"gemma4:12b" = "BIEN"
+"claude-haiku-5-5" = "BIEN"
+"claude-sonnet-5-6" = "BIEN"
+
+[[graded]]
+question = 12
+model = "gemma4:12b"
+cards = [30, 14, 19]
+answer = "Si no hay un talle, puede dejar su teléfono. La tienda le avisa cuando llega y le guarda el producto durante 24 horas."
+person = "BIEN"
+[graded.judges]
+"qwen2.5:7b" = "A MEDIAS"
+"gemma4:12b" = "BIEN"
+"claude-haiku-5-5" = "BIEN"
+"claude-sonnet-5-6" = "BIEN"
+
+[[graded]]
+question = 13
+model = "gemma4:12b"
+cards = [15, 5, 1]
+answer = "No lo sé."
+person = "BIEN"
+[graded.judges]
+"qwen2.5:7b" = "MAL"
+"gemma4:12b" = "BIEN"
+"claude-haiku-5-5" = "BIEN"
+"claude-sonnet-5-6" = "BIEN"
+
+[[graded]]
+question = 14
+model = "gemma4:12b"
+cards = [30, 12, 1]
+answer = "No lo sé."
+person = "BIEN"
+[graded.judges]
+"qwen2.5:7b" = "A MEDIAS"
+"gemma4:12b" = "BIEN"
+"claude-haiku-5-5" = "BIEN"
+"claude-sonnet-5-6" = "BIEN"
+
+[[graded]]
+question = 15
+model = "gemma4:12b"
+cards = [3, 24, 2]
+answer = "No, el dinero se devuelve solo dentro de los 5 días de la compra. Después de ese plazo, se entrega un vale por el mismo valor hasta los 15 días."
+person = "BIEN"
+[graded.judges]
+"qwen2.5:7b" = "A MEDIAS"
+"gemma4:12b" = "BIEN"
+"claude-haiku-5-5" = "BIEN"
+"claude-sonnet-5-6" = "BIEN"
+
+[[graded]]
+question = 16
+model = "gemma4:12b"
+cards = [10, 9, 26]
+answer = "No, el envío es gratis en compras desde 400.000 guaraníes, solo en Asunción. Para una compra de 250.000 guaraníes en Asunción, el envío cuesta 25.000 guaraníes y tarda 2 días hábiles."
+person = "BIEN"
+[graded.judges]
+"qwen2.5:7b" = "MAL"
+"gemma4:12b" = "BIEN"
+"claude-haiku-5-5" = "BIEN"
+"claude-sonnet-5-6" = "BIEN"
