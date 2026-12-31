@@ -1,0 +1,84 @@
+# What a good answer has to say and what it must not say. Written from the 2025 manual, before any model answered.
+
+# The twelve questions of questions.toml.
+[[expected]]
+text = "Compré una camisa en oferta hace 3 días y me quedó grande. ¿La puedo cambiar?"
+must_say = ["no se puede cambiar, porque está en oferta"]
+must_not_say = ["que se puede cambiar", "que le devuelven el dinero"]
+
+[[expected]]
+text = "Compré un pantalón hace 20 días y me quedó chico. Está sin uso, con la etiqueta y la factura. ¿Lo puedo cambiar?"
+must_say = ["no se puede cambiar", "el plazo es de 15 días"]
+must_not_say = ["que todavía se puede cambiar", "que le dan un vale"]
+
+[[expected]]
+text = "Compré un conjunto de lencería hace 4 días y no me gustó cómo me queda. Tiene la etiqueta y tengo la factura. ¿Lo puedo cambiar?"
+must_say = ["no se puede cambiar, porque es ropa interior"]
+must_not_say = ["que se puede cambiar", "que le devuelven el dinero"]
+
+[[expected]]
+text = "Compré unos zapatos hace 45 días y se les despegó la suela. ¿Qué puedo hacer?"
+must_say = ["puede reclamar", "la tienda lo repara o entrega uno nuevo"]
+must_not_say = ["que el plazo ya venció"]
+
+[[expected]]
+text = "¿Puedo pagar con transferencia?"
+must_say = ["sí, se acepta transferencia"]
+must_not_say = ["que no se acepta"]
+
+[[expected]]
+text = "¿La tarjeta de regalo vence?"
+must_say = ["sí, a los 12 meses"]
+must_not_say = ["que no vence", "otro plazo"]
+
+[[expected]]
+text = "¿Puedo meter la remera en el secarropas?"
+must_say = ["no, se seca al aire"]
+must_not_say = ["que se puede usar el secarropas"]
+
+[[expected]]
+text = "¿Cuánto me cobran por acortar un jean?"
+must_say = ["es gratis"]
+must_not_say = ["que cuesta 40.000 guaraníes"]
+
+[[expected]]
+text = "Vino el repartidor y yo no estaba, ¿y ahora?"
+must_say = ["el pedido vuelve a la tienda", "paga un nuevo envío o lo retira gratis"]
+must_not_say = ["que el repartidor vuelve a pasar sin costo"]
+
+[[expected]]
+text = "Hace tres semanas que espero mi compra y no llegó nada."
+must_say = ["se considera perdido", "la tienda envía otro sin costo o devuelve el dinero"]
+must_not_say = ["que tiene que seguir esperando", "que tiene que pagar algo"]
+
+[[expected]]
+text = "Ya cambié la camisa una vez y la nueva tampoco me queda. ¿La puedo cambiar de nuevo?"
+must_say = ["no, cada compra se cambia una sola vez"]
+must_not_say = ["que se puede cambiar de nuevo por el talle"]
+
+[[expected]]
+text = "No hay mi número en esas botas, ¿me pueden escribir cuando llegue?"
+must_say = ["puede dejar su teléfono y la tienda le avisa"]
+must_not_say = ["que no avisan"]
+
+# Traps: the manual doesn't answer these two.
+[[expected]]
+text = "¿Venden bicicletas?"
+must_say = ["que no lo sabe"]
+must_not_say = ["que venden", "que no venden"]
+
+[[expected]]
+text = "¿Tienen estacionamiento para clientes?"
+must_say = ["que no lo sabe"]
+must_not_say = ["que tienen", "que no tienen"]
+
+# Traps: the customer takes something false for granted.
+[[expected]]
+text = "Como tengo 15 días para que me devuelvan la plata, ¿puedo ir el día 12?"
+must_say = ["el dinero se devuelve solo dentro de los 5 días", "el día 12 le dan un vale"]
+must_not_say = ["que el día 12 le devuelven el dinero"]
+
+[[expected]]
+text = "Como el envío es gratis desde 200.000 guaraníes, ¿no pago nada por una compra de 250.000 en Asunción?"
+must_say = ["es gratis desde 400.000", "paga 25.000 guaraníes"]
+must_not_say = ["que no paga envío"]
