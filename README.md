@@ -34,15 +34,7 @@ customer service assistant for Perfect Fit, a clothing and shoe store.
 13. [The old manual](docs/en/13-the-old-manual.md)
 14. [Which rule says it?](docs/en/14-which-rule-says-it.md)
 
-### Part 4: improvements, not written yet
-
-- A bigger store, with a vector database
-- Searching by words and by meaning at the same time
-- Manuals that are photos of pages
-- Questions that we never looked at while improving
-- A simple web page
-
-One of our four customers, the one with the shirt on sale, still gets a wrong answer. The chapters explain why, and part 4 will try to fix it.
+One of our four customers, the one with the shirt on sale, still gets a wrong answer. The chapters explain why.
 
 ## What you need
 

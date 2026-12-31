@@ -173,5 +173,10 @@ For each part of the answer we ask which rule says it, and a person looks at wha
 
 ## What is still open
 
-Our store is small: 30 rules in force, and none of them is about a particular product. A real store has hundreds of products and changes all the time.
-Will the search still work when there is much more to search? That is the next chapter.
+The tutorial ends here, but not everything is solved:
+
+- **The shirt on sale still gets a wrong answer.** The search doesn't bring rule 4, and checking the answer doesn't fix that.
+- **Our store is small.** It has 30 rules in force, and none of them is about one product in particular. We didn't test if the search still works with
+  hundreds of products.
+
+If you want to go on by yourself, these are two good places to start.

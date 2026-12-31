@@ -169,7 +169,12 @@ De los tres modelos de la tabla, solo Sonnet lo encontró. Un consejo entero es 
 
 A cada parte de la respuesta le preguntamos qué regla la dice, y lo que no tiene regla lo mira una persona.
 
-## Lo que falta resolver
+## Lo que queda abierto
 
-Nuestra tienda es chica: 30 reglas vigentes, y ninguna habla de un producto en particular. Una tienda de verdad tiene cientos de productos y cambia
-todo el tiempo. ¿La búsqueda va a seguir funcionando cuando haya mucho más para buscar? Ese es el próximo capítulo.
+Acá termina el tutorial, pero no todo quedó resuelto:
+
+- **La camisa en oferta sigue mal contestada.** La búsqueda no trae la regla 4, y ninguna revisión de la respuesta arregla eso.
+- **Nuestra tienda es chica.** Son 30 reglas vigentes, y ninguna habla de un producto en particular. No probamos si la búsqueda sigue funcionando
+  con cientos de productos.
+
+Si querés seguir por tu cuenta, son dos buenos lugares para empezar.

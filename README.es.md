@@ -33,16 +33,7 @@ asistente de atención al cliente para Perfect Fit, una tienda de ropa y calzado
 13. [El manual viejo](docs/es/13-el-manual-viejo.md)
 14. [¿Qué regla lo dice?](docs/es/14-que-regla-lo-dice.md)
 
-### Parte 4: mejoras, todavía sin escribir
-
-- Una tienda más grande, con una base de datos vectorial
-- Buscar por palabras y por significado a la vez
-- Manuales que son fotos de páginas
-- Preguntas que nunca miramos mientras mejorábamos
-- Una página web simple
-
-Uno de nuestros cuatro clientes, el de la camisa en oferta, sigue recibiendo una respuesta equivocada. Los capítulos explican por qué, y la parte 4
-va a intentar arreglarlo.
+Uno de nuestros cuatro clientes, el de la camisa en oferta, sigue recibiendo una respuesta equivocada. Los capítulos explican por qué.
 
 ## Qué necesitás
 
