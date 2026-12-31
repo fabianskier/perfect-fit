@@ -19,6 +19,7 @@ asistente de atención al cliente para Perfect Fit, una tienda de ropa y calzado
 8. [¿Qué es una buena respuesta?](docs/es/08-que-es-una-buena-respuesta.md)
 9. [Un modelo como juez](docs/es/09-un-modelo-como-juez.md)
 10. [Salida estructurada](docs/es/10-salida-estructurada.md)
+11. [Trazas](docs/es/11-trazas.md)
 
 Los demás capítulos están en preparación.
 

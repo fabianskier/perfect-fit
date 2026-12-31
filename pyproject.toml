@@ -6,6 +6,7 @@ readme = "README.md"
 license = "MIT"
 requires-python = ">=3.12"
 dependencies = [
+    "langfuse>=5.4.0",
     "ollama>=0.6.5",
     "pydantic>=2.14.4",
     "snowballstemmer>=3.2.1",
