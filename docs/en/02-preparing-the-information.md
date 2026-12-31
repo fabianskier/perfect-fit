@@ -25,8 +25,8 @@ missed the exception. In chapter 1, with only that rule in front of it, it had c
 
 The paid model did well with the whole manual. **With a good model and little information, you may not need a RAG.**
 
-But there is another cost: reading. With one rule, qwen read about 140 tokens per question. With the whole manual, about 1,600. A **token** is
-a small piece of text, and paid models charge per token. With 30 rules it's cheap. With thousands of pages it isn't, and they may not even fit.
+Besides, reading has a cost. Paid models charge for every small piece of text they read, called a **token**. With one rule, qwen read about 140.
+With the whole manual, about 1,600. With thousands of pages it would be expensive, and they may not even fit.
 
 *One try per answer. It is an example, not a measurement.*
 
@@ -118,6 +118,18 @@ Let's follow the lingerie rule:
 2. The first `partition` separates the first line, `5. Ropa interior y trajes de baño`, from the rest.
 3. The second one separates the number, `5`, from the title.
 4. The last line joins the lines of the rule into a single text.
+
+This is the finished card:
+
+```python
+Card(
+    manual=2025,
+    number=5,
+    title="Ropa interior y trajes de baño",
+    text="La ropa interior, las medias y los trajes de baño no se cambian ni se devuelven, salvo que tengan una falla de fábrica.",
+    in_force=True,
+)
+```
 
 ## Your turn
 

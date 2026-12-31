@@ -25,8 +25,8 @@ días y pasó por alto la excepción. En el capítulo 1, con esa sola regla dela
 
 Al modelo pago le fue bien con todo el manual. **Con un buen modelo y poca información, quizás no necesites un RAG.**
 
-Pero hay otro costo: leer. Con una regla, qwen leyó unos 140 *tokens* por pregunta. Con el manual entero, unos 1.600. Un **token** es un
-pedacito de texto, y los modelos pagos cobran por token. Con 30 reglas es barato. Con miles de páginas, no, y puede que ni entren.
+Además, leer cuesta. Los modelos pagos cobran por cada pedacito de texto que leen, llamado **token**. Con una regla, qwen leyó unos 140. Con el
+manual entero, unos 1.600. Con miles de páginas sería caro, y quizás ni entren.
 
 *Una prueba por respuesta. Sirve como ejemplo, no como medición.*
 
@@ -121,6 +121,18 @@ Sigamos la regla de la lencería:
 2. El primer `partition` separa la primera línea, `5. Ropa interior y trajes de baño`, del resto.
 3. El segundo separa el número, `5`, del título.
 4. La última línea junta los renglones de la regla en un solo texto.
+
+Así queda la ficha:
+
+```python
+Card(
+    manual=2025,
+    number=5,
+    title="Ropa interior y trajes de baño",
+    text="La ropa interior, las medias y los trajes de baño no se cambian ni se devuelven, salvo que tengan una falla de fábrica.",
+    in_force=True,
+)
+```
 
 ## Tu turno
 
