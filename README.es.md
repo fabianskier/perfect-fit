@@ -10,6 +10,7 @@ asistente de atención al cliente para Perfect Fit, una tienda de ropa y calzado
 ## Capítulos
 
 1. [¿Qué es un RAG?](docs/es/01-que-es-un-rag.md)
+2. [Preparar la información](docs/es/02-preparar-la-informacion.md)
 
 Los demás capítulos están en preparación.
 

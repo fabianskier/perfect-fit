@@ -1,0 +1,11 @@
+# A person decides which manual is valid today. The AI never does.
+
+[[manuals]]
+year = 2023
+file = "manual-2023.md"
+in_force = false
+
+[[manuals]]
+year = 2025
+file = "manual-2025.md"
+in_force = true

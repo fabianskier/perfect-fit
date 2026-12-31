@@ -10,6 +10,7 @@ customer service assistant for Perfect Fit, a clothing and shoe store.
 ## Chapters
 
 1. [What is a RAG?](docs/en/01-what-is-a-rag.md)
+2. [Preparing the information](docs/en/02-preparing-the-information.md)
 
 The other chapters are on their way.
 
