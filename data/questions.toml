@@ -1,0 +1,53 @@
+# Test questions, written before building the search. `card` is the number of the right card in the 2025 manual.
+
+# The four customers.
+[[questions]]
+text = "Compré una camisa en oferta hace 3 días y me quedó grande. ¿La puedo cambiar?"
+card = 4
+
+[[questions]]
+text = "Compré un pantalón hace 20 días y me quedó chico. Está sin uso, con la etiqueta y la factura. ¿Lo puedo cambiar?"
+card = 2
+
+[[questions]]
+text = "Compré un conjunto de lencería hace 4 días y no me gustó cómo me queda. Tiene la etiqueta y tengo la factura. ¿Lo puedo cambiar?"
+card = 5
+
+[[questions]]
+text = "Compré unos zapatos hace 45 días y se les despegó la suela. ¿Qué puedo hacer?"
+card = 6
+
+# Same words as the manual.
+[[questions]]
+text = "¿Puedo pagar con transferencia?"
+card = 12
+
+[[questions]]
+text = "¿La tarjeta de regalo vence?"
+card = 25
+
+# Different words from the manual.
+[[questions]]
+text = "¿Puedo meter la remera en el secarropas?"
+card = 29
+
+[[questions]]
+text = "¿Cuánto me cobran por acortar un jean?"
+card = 8
+
+[[questions]]
+text = "Vino el repartidor y yo no estaba, ¿y ahora?"
+card = 22
+
+[[questions]]
+text = "Hace tres semanas que espero mi compra y no llegó nada."
+card = 23
+
+# Another card looks similar.
+[[questions]]
+text = "Ya cambié la camisa una vez y la nueva tampoco me queda. ¿La puedo cambiar de nuevo?"
+card = 17
+
+[[questions]]
+text = "No hay mi número en esas botas, ¿me pueden escribir cuando llegue?"
+card = 30
