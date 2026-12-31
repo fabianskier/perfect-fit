@@ -15,6 +15,7 @@ asistente de atención al cliente para Perfect Fit, una tienda de ropa y calzado
 4. [Buscar por palabras](docs/es/04-buscar-por-palabras.md)
 5. [La raíz de las palabras](docs/es/05-la-raiz-de-las-palabras.md)
 6. [Embeddings](docs/es/06-embeddings.md)
+7. [Contestar](docs/es/07-contestar.md)
 
 Los demás capítulos están en preparación.
 
